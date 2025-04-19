@@ -2,9 +2,8 @@
 
 - [[Home]]
 - [[Concept]]
-- [[Project Charter]]
+- [[Clerk]]
 - [[Configuration Guide]]
 - [[Developer Guide]]
-- [[LLM Processing]]
-- [[GitHub Integration]]
-- [[Roadmap]]
+
+
