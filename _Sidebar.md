@@ -1,8 +1,8 @@
 # Clerk Wiki
 
 - [[Home]]
+- [[Concept]]
 - [[Project Charter]]
-- [[Getting Started]]
 - [[Configuration Guide]]
 - [[Developer Guide]]
 - [[LLM Processing]]
