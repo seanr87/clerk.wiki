@@ -1,4 +1,3 @@
-# Clerk
 Order from chaos
 
 ## Goals
